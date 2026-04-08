@@ -6,4 +6,6 @@
 
 #This is an subtraction program
 
-#this is a multiplication programm 
+#this is a multiplication programm
+
+#This is a modulo program
